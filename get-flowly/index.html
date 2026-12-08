@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="de" data-type="software" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get Flowly: KI-Agenten und Webseiten für Betriebe aus Berlin</title>
+<meta name="description" content="Wir bauen Webseiten für Betriebe, betreiben sie für 20 € im Monat und nehmen Ihnen mit KI-Agenten Anrufe und E-Mails ab.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Get Flowly: KI-Agenten und Webseiten für Betriebe aus Berlin">
+<meta property="og:description" content="Webseiten, Hosting mit Betreuung, Besucher-Dashboard und KI-Agenten für Betriebe.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo-96.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#05070c">
+<!-- <link rel="canonical" href="https://[Domain von Get Flowly]/"> : sobald die Domain feststeht -->
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<style>
+@font-face { font-family: "Chivo"; src: url("fonts/chivo-latin.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Chivo Mono"; src: url("fonts/chivo-mono-latin.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+</style>
+<link rel="preload" href="fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #05070c; --p-surface: #0c111b; --p-ink: #f2f5fa; --p-muted: #a3aab5;
+  --p-accent: #2f7bff; --p-accent-ink: #05070c; --p-action: #2f7bff; --p-action-ink: #05070c;
+  --p-inv-bg: #f2f5fa; --p-inv-surface: #dee2e7; --p-inv-ink: #05070c; --p-inv-muted: #51555b;
+  --p-inv-accent: #2f7bff; --p-inv-accent-ink: #05070c; --p-inv-action: #2f7bff; --p-inv-action-ink: #05070c;
+  --font-display: "Chivo", system-ui, sans-serif;
+  --font-text: "Chivo", system-ui, sans-serif;
+  --font-mono: "Chivo Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+  --ly-scale: 0.96;
+}
+</style>
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<link rel="modulepreload" href="assets/moments/liquid-type/moment.js">
+</head>
+<body>
+<!-- type: software (KI-Firma mit eigenem Produkt Flowly Insights)
+     deal: hero triptych, nav nav-centre (nav-cards neu gezogen: keine Fotos für Bildkarten), close close-word,
+     footer footer-columns, rhythm surface-pairs, buttons pill, mark: das Logo des Kunden
+     Farben: die eigenen des Logos (Schwarz, Elektroblau, Silber) über start.mjs brand; Schrift: Chivo + Chivo Mono
+     moments: word-highlight (#demo, eigene Aussage), liquid-type (Name im Abschluss) -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Zum Inhalt</a>
+    <a class="nav__logo" href="#top"><img class="gf-logo" src="img/logo-96.png" alt="" width="36" height="36">Get Flowly</a>
+    <nav class="nav__links" aria-label="Hauptmenü">
+      <div class="nav__item">
+        <a class="nav__link" href="#leistungen">Leistungen <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Webseiten</p>
+              <a href="#leistungen">Webseiten bauen<span>Neu gestaltet, mit Demo vorab</span></a>
+              <a href="#leistungen">Webseiten optimieren<span>Ihre bestehende Seite verbessert</span></a>
+              <a href="#preise">Domain und Hosting<span>20 € im Monat mit Betreuung</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">KI und Daten</p>
+              <a href="#ki">KI-Telefonassistent<span>Nimmt jeden Anruf an</span></a>
+              <a href="#ki">E-Mail-Automatisierung<span>Sortiert und beantwortet E-Mails</span></a>
+              <a href="#insights">Flowly Insights<span>Zählt, was die Webseite bringt</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#arbeiten">
+              <div class="panel"><img class="frame__img" src="img/ref-pension-720.webp" alt="Zimmerseite einer Webseite für eine Pension" loading="lazy"></div>
+              <span class="t-card">Unsere Arbeiten</span>
+              <span class="t-small muted">Sieben Webseiten zum Durchblättern</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#insights">Insights</a></div>
+      <div class="nav__item"><a class="nav__link" href="#arbeiten">Arbeiten</a></div>
+      <div class="nav__item"><a class="nav__link" href="#preise">Preise</a></div>
+      <div class="nav__item"><a class="nav__link" href="#team">Team</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#termin">Termin anfragen</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO: triptych -->
+  <section class="hero hero--triptych" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="span-3">
+        <h1 id="hero-h">KI und Webseiten für Betriebe</h1>
+        <p class="hero__lead">Wir bauen Ihre Webseite, betreiben sie für 20&nbsp;€ im Monat und nehmen Ihnen mit KI-Agenten Anrufe und E-Mails ab. Aus Berlin.</p>
+      </div>
+      <div class="ly-collage span-6 start-4" role="img" aria-label="Webseiten, die Get Flowly gebaut hat, neben dem Besucher-Dashboard Flowly Insights, einem Telefonat mit dem KI-Agenten und einer sortierten E-Mail">
+        <div class="ly-collage__set is-on">
+          <div class="ly-piece pc-shot" style="left: 4%; top: 5%; width: 70%; height: 52%"><img src="img/ref-dach.webp" alt="" fetchpriority="high"></div>
+          <div class="ly-piece pc-kpi" style="left: 40%; top: 50%; width: 56%">
+            <span class="pc-kpi__head"><img src="img/logo-96.png" alt="" width="20" height="20">Flowly Insights · Monat</span>
+            <div class="pc-kpi__grid">
+              <span><small>Besucher</small><b>1.284</b></span>
+              <span><small>Anrufe</small><b>37</b></span>
+              <span><small>WhatsApp</small><b>22</b></span>
+              <span><small>Routen</small><b>41</b></span>
+            </div>
+            <div class="pc-bars" aria-hidden="true"><i style="--v:.35"></i><i style="--v:.5"></i><i style="--v:.42"></i><i style="--v:.66"></i><i style="--v:.58"></i><i style="--v:.8"></i><i style="--v:.72"></i><i style="--v:.95"></i></div>
+          </div>
+          <div class="ly-piece pc-note" style="left: 4%; top: 64%; width: 32%">
+            <small>Webseite</small><strong>Online</strong><span>Domain und Hosting eingerichtet</span>
+          </div>
+        </div>
+        <div class="ly-collage__set" aria-hidden="true">
+          <div class="ly-piece pc-shot" style="left: 26%; top: 5%; width: 70%; height: 52%"><img src="img/ref-cafe.webp" alt=""></div>
+          <div class="ly-piece pc-call" style="left: 4%; top: 42%; width: 52%">
+            <span class="pc-call__head"><i class="pc-dot"></i>Anruf · KI-Agent</span>
+            <p class="pc-msg pc-msg--in">Haben Sie Samstag um 19 Uhr noch einen Tisch für vier?</p>
+            <p class="pc-msg">Ja, um 19 Uhr ist frei. Auf welchen Namen darf ich reservieren?</p>
+          </div>
+          <div class="ly-piece pc-note" style="left: 62%; top: 66%; width: 34%">
+            <small>Kalender</small><strong>Sa · 19:00</strong><span>Tisch für 4 eingetragen</span>
+          </div>
+        </div>
+        <div class="ly-collage__set" aria-hidden="true">
+          <div class="ly-piece pc-shot" style="left: 4%; top: 5%; width: 62%; height: 46%"><img src="img/ref-pension.webp" alt=""></div>
+          <div class="ly-piece pc-shot" style="left: 52%; top: 40%; width: 44%; height: 34%"><img src="img/ref-baeckerei.webp" alt=""></div>
+          <div class="ly-piece pc-mail" style="left: 4%; top: 58%; width: 44%">
+            <span class="pc-call__head"><i class="pc-dot"></i>E-Mail · sortiert</span>
+            <b>Anfrage: Zimmer für 2 Nächte</b>
+            <span class="pc-mail__row"><em>Buchung</em>Antwort-Entwurf liegt bereit</span>
+          </div>
+        </div>
+      </div>
+      <div class="span-3 start-10 hero__cta"><a class="btn btn--primary" href="#termin">Termin anfragen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+    </div></div>
+  </section>
+
+  <!-- VISITENKARTE: split, Bild links, warum ein guter Online-Auftritt zählt -->
+  <section class="section" id="visitenkarte" aria-labelledby="visitenkarte-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-7 gf-scene-wrap">
+          <div class="gf-scene" role="img" aria-label="Eine Visitenkarte liegt vor der Webseite eines Entrümpelungsbetriebs: Die Webseite ist die Visitenkarte im Internet">
+            <div class="gf-scene__site"><img src="img/ref-entruempelung.webp" alt="" loading="lazy"></div>
+            <div class="gf-vcard">
+              <div class="gf-vcard__top"><b>Ihr Betrieb</b><span>Entrümpelung in Berlin</span></div>
+              <div class="gf-vcard__bottom"><em>ihr-betrieb.de</em><span>Leistungen · Preise · Kontakt</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="span-5 start-8 gf-ki-text">
+          <h2 id="visitenkarte-h">Ihre Webseite ist die Visitenkarte Ihres Betriebs</h2>
+          <p class="t-lead">Bevor jemand anruft oder vorbeikommt, sucht er Sie im Internet. Dort entscheidet sich, ob er bleibt.</p>
+          <ul class="gf-points">
+            <li><b>Der erste Eindruck zählt:</b> Eine gepflegte Seite zeigt, dass Sie Ihre Arbeit ernst nehmen.</li>
+            <li><b>Gefunden werden:</b> Wer nach Ihrer Leistung sucht, soll bei Ihnen landen und nicht bei der Konkurrenz.</li>
+            <li><b>Immer erreichbar:</b> Leistungen, Preise und Kontakt, auch nachts und am Wochenende.</li>
+            <li><b>Vertrauen vor dem ersten Anruf:</b> Echte Fotos und klare Ansprechpartner machen aus Besuchern Kunden.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEISTUNGEN: features-2x2, zwei Bildschirme -->
+  <section class="section g2" id="leistungen" aria-labelledby="leistungen-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="leistungen-h">Was wir für Betriebe bauen. <span class="muted">Von der Webseite bis zum KI-Agenten.</span></h2>
+        </div>
+        <div class="grid">
+          <article class="card card--row card--open span-6">
+            <h3>Webseiten bauen und optimieren</h3>
+            <p>Neu gestaltet oder Ihre bestehende Seite verbessert, für Handy und Computer.</p>
+            <div class="panel gf-panel"><img class="frame__img" src="img/ref-bestattung.webp" alt="Startseite einer Webseite für ein Bestattungsunternehmen" loading="lazy"></div>
+          </article>
+          <article class="card card--row card--open span-6">
+            <h3>Domain und Hosting für 20&nbsp;€ im Monat</h3>
+            <p>Sie sehen nur das Design. Domain kaufen, einrichten und alles drumherum erledigen wir.</p>
+            <div class="panel gf-panel gf-panel--ui">
+              <div class="gf-list" role="img" aria-label="Checkliste: Domain gekauft, Hosting eingerichtet, Seite online, Ansprechpartner zugewiesen">
+                <div class="gf-list__head"><span>ihr-betrieb.de</span><em>Online</em></div>
+                <div class="gf-list__row"><i></i>Domain gekauft und verbunden</div>
+                <div class="gf-list__row"><i></i>Hosting eingerichtet</div>
+                <div class="gf-list__row"><i></i>Verschlüsselte Verbindung aktiv</div>
+                <div class="gf-list__row"><i></i>Fester Ansprechpartner: Get Flowly</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card card--row card--open span-6">
+          <h3>Besucher zählen mit Flowly Insights</h3>
+          <p>Besucher, Anrufe, WhatsApp und Routen auf einer Seite, dazu ein Bericht jeden Monat.</p>
+          <div class="panel gf-panel gf-panel--ui">
+            <div class="gf-mini" role="img" aria-label="Ausschnitt aus Flowly Insights: Besucher und Anfragen im Monat">
+              <div class="gf-mini__kpis">
+                <span><small>Besucher</small><b>1.284</b></span>
+                <span><small>Anfragen</small><b>63</b></span>
+                <span><small>Anrufe</small><b>37</b></span>
+              </div>
+              <div class="pc-bars pc-bars--tall" aria-hidden="true"><i style="--v:.3"></i><i style="--v:.45"></i><i style="--v:.4"></i><i style="--v:.55"></i><i style="--v:.5"></i><i style="--v:.62"></i><i style="--v:.7"></i><i style="--v:.66"></i><i style="--v:.82"></i><i style="--v:.76"></i><i style="--v:.9"></i><i style="--v:.86"></i></div>
+            </div>
+          </div>
+        </article>
+        <article class="card card--row card--open span-6">
+          <h3>Anrufe und E-Mails mit KI-Agenten</h3>
+          <p>Der KI-Agent nimmt Anrufe an, trägt Termine ein und sortiert Ihre E-Mails.</p>
+          <div class="panel gf-panel gf-panel--ui">
+            <div class="gf-chat" role="img" aria-label="Telefonat: Ein Anrufer fragt nach einem Termin, der KI-Agent bietet Donnerstag um 10 Uhr an">
+              <span class="pc-call__head"><i class="pc-dot"></i>Anruf läuft · 01:12</span>
+              <p class="pc-msg pc-msg--in">Ich bräuchte diese Woche noch einen Termin.</p>
+              <p class="pc-msg">Donnerstag um 10 Uhr ist frei. Soll ich ihn für Sie eintragen?</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS: app-frame -->
+  <section class="section ground-surface" id="insights" aria-labelledby="insights-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <h2 id="insights-h" class="span-5">Flowly Insights zeigt, was Ihre Webseite bringt</h2>
+        <p class="span-7 start-6 muted gf-intro">Jede Webseite bekommt ihr Dashboard: Besucher, Anrufe, WhatsApp-Nachrichten und geplante Routen, nach Tag, Woche, Monat und Jahr. Am Monatsende kommt der Bericht, und Sie öffnen alles über Ihren eigenen Link.</p>
+      </div>
+      <div class="ui app fill gf-app" data-visual role="img" aria-label="Flowly Insights: links die Liste der Webseiten, rechts das Dashboard eines Restaurants mit Besuchern, Anfragen, Anrufen, WhatsApp und Routen im Monat">
+        <div class="app__pane app__pane--list">
+          <div class="gf-side">
+            <div class="gf-side__brand"><img src="img/logo-96.png" alt="" width="22" height="22">Flowly <b>Insights</b></div>
+            <p class="gf-side__label">Webseiten</p>
+            <div class="gf-side__row is-on"><span><b>Restaurant</b><small>Prenzlauer Berg</small></span><em>Live</em></div>
+            <div class="gf-side__row"><span><b>Bäckerei</b><small>Neukölln</small></span><em>Live</em></div>
+            <div class="gf-side__row"><span><b>Dachdecker</b><small>Spandau</small></span><em>Live</em></div>
+            <div class="gf-side__row"><span><b>Pension</b><small>Charlottenburg</small></span><em>Live</em></div>
+            <div class="gf-side__row"><span><b>Entrümpelung</b><small>Lichtenberg</small></span><em>Live</em></div>
+          </div>
+        </div>
+        <div class="app__pane app__pane--open">
+          <div class="gf-dash">
+            <div class="gf-dash__top">
+              <div><b class="gf-dash__name">Restaurant · Prenzlauer Berg</b><small>Dezember 2026 · bis heute</small></div>
+              <div class="gf-seg" aria-hidden="true"><span>Tag</span><span>Woche</span><span class="is-on">Monat</span><span>Jahr</span></div>
+            </div>
+            <div class="gf-dash__kpis">
+              <span class="is-on"><small>Besucher</small><b>1.284</b><em>+18 %</em></span>
+              <span><small>Anfragen</small><b>63</b><em>+9 %</em></span>
+              <span><small>Anrufe</small><b>37</b><em>+4 %</em></span>
+              <span><small>WhatsApp</small><b>22</b><em>+11 %</em></span>
+              <span><small>Routen geplant</small><b>41</b><em>+6 %</em></span>
+            </div>
+            <div class="gf-chart" aria-hidden="true">
+              <svg viewBox="0 0 600 160" preserveAspectRatio="none">
+                <defs><linearGradient id="gfArea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2f7bff" stop-opacity=".35"/><stop offset="1" stop-color="#2f7bff" stop-opacity="0"/></linearGradient></defs>
+                <path d="M0 130 L40 118 L80 124 L120 100 L160 108 L200 86 L240 92 L280 70 L320 78 L360 60 L400 66 L440 44 L480 52 L520 34 L560 40 L600 22 L600 160 L0 160 Z" fill="url(#gfArea)"/>
+                <path class="gf-chart__line" d="M0 130 L40 118 L80 124 L120 100 L160 108 L200 86 L240 92 L280 70 L320 78 L360 60 L400 66 L440 44 L480 52 L520 34 L560 40 L600 22" fill="none" stroke="#2f7bff" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+              </svg>
+            </div>
+            <div class="gf-funnel">
+              <span><small>Besucher</small><b>1.284</b></span><i aria-hidden="true"></i>
+              <span><small>Anfragen</small><b>63</b></span><i aria-hidden="true"></i>
+              <span><small>Aufträge</small><b>21</b></span><i aria-hidden="true"></i>
+              <span><small>Umsatz aus der Webseite</small><b>3.480 €</b></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KI-AGENTEN: split-text-left mit Diagramm -->
+  <section class="section" id="ki" aria-labelledby="ki-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 gf-ki-text">
+          <h2 id="ki-h">KI-Agenten übernehmen die Routine</h2>
+          <p class="t-lead">Eine Empfangskraft können sich viele Betriebe nicht leisten. Mit KI wird das jetzt einfach und bezahlbar.</p>
+          <ul class="gf-points">
+            <li><b>Nimmt jeden Anruf an,</b> auch nach Feierabend und am Wochenende.</li>
+            <li><b>Bucht, verschiebt und storniert Termine</b> direkt in Ihrem Kalender.</li>
+            <li><b>Beantwortet Fragen</b> zu Preisen, Adresse und Öffnungszeiten.</li>
+            <li><b>Stellt zu Ihnen durch,</b> wenn ein Mensch gefragt ist.</li>
+            <li><b>Sortiert E-Mails</b> und legt Antworten als Entwurf bereit.</li>
+          </ul>
+        </div>
+        <div class="span-7 start-6 gf-flow-wrap">
+          <figure class="gf-flow" role="img" aria-label="Ablauf: Anrufe und E-Mails gehen an den KI-Agenten. Er trägt Termine in den Kalender ein, beantwortet Fragen aus dem Wissen über Ihren Betrieb und leitet an einen Menschen weiter.">
+            <svg viewBox="0 0 640 460" aria-hidden="true">
+              <g class="gf-flow__lines">
+                <path id="gfl1" d="M150 130 C 230 130, 230 230, 290 230"/>
+                <path id="gfl2" d="M150 330 C 230 330, 230 230, 290 230"/>
+                <path id="gfl3" d="M350 230 C 420 230, 420 90, 490 90"/>
+                <path id="gfl4" d="M350 230 L 490 230"/>
+                <path id="gfl5" d="M350 230 C 420 230, 420 370, 490 370"/>
+              </g>
+              <g class="gf-flow__pulses">
+                <circle r="5"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#gfl1"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite"><mpath href="#gfl2"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.8s" begin=".7s" repeatCount="indefinite"><mpath href="#gfl3"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.8s" begin="1.6s" repeatCount="indefinite"><mpath href="#gfl4"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.8s" begin="2.2s" repeatCount="indefinite"><mpath href="#gfl5"/></animateMotion></circle>
+              </g>
+            </svg>
+            <div class="gf-node" style="left: 0%; top: 28.3%"><span class="gf-node__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>Anrufe</div>
+            <div class="gf-node" style="left: 0%; top: 71.7%"><span class="gf-node__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>E-Mails</div>
+            <div class="gf-node gf-node--hub" style="left: 50%; top: 50%"><img src="img/logo-96.png" alt="" width="44" height="44"></div>
+            <div class="gf-node gf-node--out" style="left: 76.6%; top: 19.6%"><span class="gf-node__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>Kalender</div>
+            <div class="gf-node gf-node--out" style="left: 76.6%; top: 50%"><span class="gf-node__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6"/></svg></span>Wissen</div>
+            <div class="gf-node gf-node--out" style="left: 76.6%; top: 80.4%"><span class="gf-node__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>Mensch</div>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARBEITEN: Karten-Stapel zum Antippen -->
+  <section class="section" id="arbeiten" aria-labelledby="arbeiten-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 gf-deck-text">
+          <h2 id="arbeiten-h">Webseiten, die wir gebaut haben</h2>
+          <p class="t-lead">Tippen Sie auf die Karte, dann kommt das nächste Design nach vorn.</p>
+          <div class="gf-deck-info" aria-live="polite">
+            <p class="gf-deck-count"><span data-deck-index>1</span> / <span data-deck-total>7</span></p>
+            <p class="gf-deck-title" data-deck-title>Restaurant</p>
+            <p data-deck-text class="muted">Speisekarte, Räume für Feiern und Tischreservierung.</p>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn--secondary" type="button" data-deck-next>Nächstes Design zeigen</button>
+          </div>
+        </div>
+        <div class="span-7 start-6">
+          <div class="gf-deck" data-deck data-ui="">
+            <button class="gf-deck__card" type="button" data-title="Restaurant" data-text="Speisekarte, Räume für Feiern und Tischreservierung."><img src="img/ref-restaurant.webp" alt="Webseite eines Restaurants: Übersicht der Räume mit Fotos" loading="lazy"></button>
+            <button class="gf-deck__card" type="button" data-title="Café" data-text="Die beliebtesten Gerichte mit Preisen, Öffnungszeiten und Anfahrt."><img src="img/ref-cafe.webp" alt="Webseite eines Cafés: beliebte Gerichte mit Fotos und Preisen" loading="lazy"></button>
+            <button class="gf-deck__card" type="button" data-title="Dachdecker" data-text="Leistungen, Notdienst und eine Anfrage in drei Klicks."><img src="img/ref-dach.webp" alt="Webseite eines Dachdeckers: Startseite mit Dachdecker bei der Arbeit" loading="lazy"></button>
+            <button class="gf-deck__card" type="button" data-title="Pension" data-text="Zimmer, Frühstück, Preise und eine Anfrage ohne Umweg."><img src="img/ref-pension.webp" alt="Webseite einer Pension: Zimmerübersicht" loading="lazy"></button>
+            <button class="gf-deck__card" type="button" data-title="Bäckerei" data-text="Sortiment, Vorbestellung und der Weg in den Laden."><img src="img/ref-baeckerei.webp" alt="Webseite einer Bäckerei: Startseite mit frischem Brot" loading="lazy"></button>
+            <button class="gf-deck__card" type="button" data-title="Entrümpelung" data-text="Leistungen, Ablauf und Fotos von Einsätzen vorher und nachher."><img src="img/ref-entruempelung.webp" alt="Webseite einer Entrümpelungsfirma: Fotos von geräumten Dachböden und Garagen" loading="lazy"></button>
+            <button class="gf-deck__card" type="button" data-title="Bestatter" data-text="Erste Schritte im Trauerfall, Bestattungsarten und Kosten."><img src="img/ref-bestattung.webp" alt="Webseite eines Bestattungsunternehmens: Startseite mit Kirche" loading="lazy"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABLAUF: steps -->
+  <section class="section" id="ablauf" aria-labelledby="ablauf-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="ablauf-h">In 3 Schritten zur neuen Webseite</h2>
+      </div>
+      <div class="grid">
+        <article class="card card--row card--open span-4">
+          <span class="step-num">1</span>
+          <h3>Die Demo Ihrer Webseite</h3>
+          <p>Wir bauen vorab eine Demo, damit Sie sehen, wohin es geht.</p>
+          <div class="panel gf-panel gf-panel--step"><img class="frame__img" src="img/ref-restaurant-720.webp" alt="Demo einer Restaurant-Webseite" loading="lazy"></div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <span class="step-num">2</span>
+          <h3>Ihre Wünsche für die Webseite</h3>
+          <p>Sie teilen Ihre Ideen mit, wir setzen sie um.</p>
+          <div class="panel gf-panel gf-panel--step gf-panel--ui">
+            <div class="gf-chat gf-chat--small" role="img" aria-label="Nachrichten: Der Kunde wünscht ein größeres Foto und ein Formular, Get Flowly bestätigt beides">
+              <p class="pc-msg pc-msg--in">Das Foto oben gern größer, und ein Formular für Anfragen.</p>
+              <p class="pc-msg">Erledigt. Beides ist jetzt auf der Demo zu sehen.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <span class="step-num">3</span>
+          <h3>Die Webseite geht online</h3>
+          <p>Domain, Hosting und alles drumherum übernehmen wir.</p>
+          <div class="panel gf-panel gf-panel--step gf-panel--ui">
+            <div class="gf-list gf-list--small" role="img" aria-label="Status: Domain verbunden, Seite online">
+              <div class="gf-list__head"><span>ihr-betrieb.de</span><em>Online</em></div>
+              <div class="gf-list__row"><i></i>Domain verbunden</div>
+              <div class="gf-list__row"><i></i>Seite veröffentlicht</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO: word-highlight -->
+  <section class="section statement" id="demo" data-moment="word-highlight" aria-label="Warum wir vorab eine Demo bauen">
+    <div class="wrap">
+      <p class="t-label">Warum wir vorab eine Demo bauen</p>
+      <p class="mo-wh__text">Die <strong>Demo</strong> ist der Richtwert für Ihre Webseite. Die Richtung steht schon, und von dort arbeiten wir mit Ihnen weiter: Was fehlt, kommt dazu, und was Ihnen nicht gefällt, nehmen wir wieder raus.</p>
+    </div>
+  </section>
+
+  <!-- PREISE: drei Ansichten -->
+  <section class="section" id="preise" aria-labelledby="preise-h">
+    <div class="wrap">
+      <div class="gf-price-head">
+        <div>
+          <h2 id="preise-h">Preise und Pakete</h2>
+          <p class="muted">Die Webseite zahlen Sie einmal, Domain und Hosting monatlich. Alles andere auf Anfrage.</p>
+        </div>
+        <div class="gf-seg gf-seg--tabs" role="tablist" aria-label="Ansicht der Preise">
+          <button type="button" role="tab" id="tab-pakete" aria-controls="pane-pakete" aria-selected="true">Pakete</button>
+          <button type="button" role="tab" id="tab-vergleich" aria-controls="pane-vergleich" aria-selected="false" tabindex="-1">Vergleich</button>
+          <button type="button" role="tab" id="tab-bauen" aria-controls="pane-bauen" aria-selected="false" tabindex="-1">Zusammenstellen</button>
+        </div>
+      </div>
+      <div class="gf-panes">
+        <div class="gf-pane" role="tabpanel" id="pane-pakete" aria-labelledby="tab-pakete">
+          <div class="grid gf-plans">
+            <article class="card card--plan span-4">
+              <h3>Webseite</h3>
+              <p class="muted">Design nach Ihren Wünschen, einmal bezahlt</p>
+              <p class="price"><span class="t-stat">Auf Anfrage</span></p>
+              <a class="btn btn--secondary" href="#termin" data-pick="webseite">Webseite anfragen</a>
+              <ul class="checks">
+                <li>Demo vorab als Richtwert</li>
+                <li>Änderungen nach Ihren Ideen</li>
+                <li>Impressum und Datenschutz</li>
+                <li>Für Handy und Computer</li>
+                <li>Auch als Optimierung Ihrer Seite</li>
+              </ul>
+            </article>
+            <article class="card card--plan span-4 is-featured">
+              <h3>Domain, Hosting, Betreuung</h3>
+              <p class="muted">Ihre Seite bleibt online, wir bleiben erreichbar</p>
+              <p class="price"><span class="t-stat">20&nbsp;€</span><span class="muted">im Monat</span></p>
+              <a class="btn btn--secondary" href="#termin" data-pick="hosting">Abo anfragen</a>
+              <ul class="checks">
+                <li>Domain kaufen und einrichten</li>
+                <li>Hosting Ihrer Webseite</li>
+                <li>Ein fester Ansprechpartner</li>
+                <li>Erreichbar per Telefon, WhatsApp und E-Mail</li>
+              </ul>
+            </article>
+            <article class="card card--plan span-4">
+              <h3>KI und Automatisierung</h3>
+              <p class="muted">Für Telefon, E-Mail und wiederkehrende Abläufe</p>
+              <p class="price"><span class="t-stat">Auf Anfrage</span></p>
+              <a class="btn btn--secondary" href="#termin" data-pick="ki">Beratung anfragen</a>
+              <ul class="checks">
+                <li>KI-Telefonassistent</li>
+                <li>E-Mail-Automatisierung</li>
+                <li>Anbindung an Ihren Kalender</li>
+                <li>Ablauf gemeinsam mit Ihnen geplant</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        <div class="gf-pane" role="tabpanel" id="pane-vergleich" aria-labelledby="tab-vergleich" hidden>
+          <div class="gf-table" role="table" aria-label="Was in welchem Paket enthalten ist">
+            <div class="gf-table__row gf-table__row--head" role="row">
+              <span role="columnheader">Enthalten</span>
+              <span role="columnheader">Webseite<small>auf Anfrage</small></span>
+              <span role="columnheader">Hosting und Betreuung<small>20 € im Monat</small></span>
+              <span role="columnheader">KI und Automatisierung<small>auf Anfrage</small></span>
+            </div>
+            <div class="gf-table__row" role="row"><span role="rowheader">Demo vorab</span><span role="cell" class="y">Ja</span><span role="cell" class="n">Nein</span><span role="cell" class="n">Nein</span></div>
+            <div class="gf-table__row" role="row"><span role="rowheader">Design nach Ihren Wünschen</span><span role="cell" class="y">Ja</span><span role="cell" class="n">Nein</span><span role="cell" class="n">Nein</span></div>
+            <div class="gf-table__row" role="row"><span role="rowheader">Impressum und Datenschutz</span><span role="cell" class="y">Ja</span><span role="cell" class="n">Nein</span><span role="cell" class="n">Nein</span></div>
+            <div class="gf-table__row" role="row"><span role="rowheader">Domain kaufen und einrichten</span><span role="cell" class="n">Nein</span><span role="cell" class="y">Ja</span><span role="cell" class="n">Nein</span></div>
+            <div class="gf-table__row" role="row"><span role="rowheader">Hosting</span><span role="cell" class="n">Nein</span><span role="cell" class="y">Ja</span><span role="cell" class="n">Nein</span></div>
+            <div class="gf-table__row" role="row"><span role="rowheader">Fester Ansprechpartner</span><span role="cell" class="n">Nein</span><span role="cell" class="y">Ja</span><span role="cell" class="y">Ja</span></div>
+            <div class="gf-table__row" role="row"><span role="rowheader">KI-Telefonassistent</span><span role="cell" class="n">Nein</span><span role="cell" class="n">Nein</span><span role="cell" class="y">Ja</span></div>
+            <div class="gf-table__row" role="row"><span role="rowheader">E-Mail-Automatisierung</span><span role="cell" class="n">Nein</span><span role="cell" class="n">Nein</span><span role="cell" class="y">Ja</span></div>
+          </div>
+        </div>
+        <div class="gf-pane" role="tabpanel" id="pane-bauen" aria-labelledby="tab-bauen" hidden>
+          <div class="grid gf-builder">
+            <fieldset class="span-7 gf-builder__opts">
+              <legend class="t-label">Was brauchen Sie?</legend>
+              <label class="gf-opt"><input type="checkbox" value="webseite" data-once="Webseite"><span><b>Neue Webseite</b><small>Einmalig, auf Anfrage</small></span></label>
+              <label class="gf-opt"><input type="checkbox" value="optimierung" data-once="Optimierung"><span><b>Webseite optimieren</b><small>Einmalig, auf Anfrage</small></span></label>
+              <label class="gf-opt"><input type="checkbox" value="hosting" data-month="20"><span><b>Domain, Hosting, Betreuung</b><small>20 € im Monat</small></span></label>
+              <label class="gf-opt"><input type="checkbox" value="insights" data-once="Insights"><span><b>Flowly Insights</b><small>Auf Anfrage</small></span></label>
+              <label class="gf-opt"><input type="checkbox" value="ki" data-once="KI-Telefon"><span><b>KI-Telefonassistent</b><small>Auf Anfrage</small></span></label>
+              <label class="gf-opt"><input type="checkbox" value="email" data-once="E-Mail"><span><b>E-Mail-Automatisierung</b><small>Auf Anfrage</small></span></label>
+            </fieldset>
+            <div class="span-5 gf-builder__sum card">
+              <p class="t-label">Ihre Auswahl</p>
+              <p class="gf-sum__month"><span class="t-stat" data-sum-month>0&nbsp;€</span><span class="muted">im Monat</span></p>
+              <p class="gf-sum__rest" data-sum-rest>Wählen Sie links aus, was Sie brauchen.</p>
+              <a class="btn btn--secondary" href="#termin" data-pick-selection>Auswahl anfragen</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRAGEN -->
+  <section class="section section--faq" id="fragen" aria-labelledby="fragen-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5">
+          <h2 id="fragen-h">Fragen zu Webseite, Abo und KI-Agenten</h2>
+          <a class="gf-ask" href="#termin"><svg class="gf-ic gf-ic--lg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect width="20" height="16" x="2" y="4" rx="2"/></svg><span><b>Noch eine Frage?</b><span class="muted">Stellen Sie sie in der Terminanfrage.</span></span></a>
+        </div>
+        <div class="span-7 start-6 faq">
+          <div class="faq__item"><h3>Was kostet eine Webseite?</h3><p>Die Webseite ist ein einmaliger Preis für das Design. Er hängt vom Umfang ab, deshalb nennen wir ihn nach dem ersten Gespräch.</p></div>
+          <div class="faq__item"><h3>Was ist im Monatsabo für die Webseite enthalten?</h3><p>Für 20 € im Monat kaufen wir Ihre Domain, hosten die Webseite und bleiben Ihr fester Ansprechpartner.</p></div>
+          <div class="faq__item"><h3>Bleiben Impressum und Datenschutz der Webseite gleich?</h3><p>Ja, bei Änderungen am Design. Kommen ein Shop, eine Reservierung oder Cookies dazu, brauchen Sie neue Texte. Darauf weisen wir Sie hin.</p></div>
+          <div class="faq__item"><h3>Muss ich mich um die Technik der Webseite kümmern?</h3><p>Nein. Sie sehen das Design und sagen, was Sie möchten. Domain, Hosting und alles drumherum übernehmen wir.</p></div>
+          <div class="faq__item"><h3>Was machen KI-Agenten am Telefon?</h3><p>Sie nehmen Anrufe an, tragen Termine ein, beantworten einfache Fragen und stellen zu Ihnen durch, wenn ein Mensch gefragt ist.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section ground-surface" id="team" aria-labelledby="team-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="grid grid--top gf-team-head">
+        <h2 id="team-h" class="span-5">Get Flowly begann in einem Restaurant</h2>
+        <div class="span-7 start-6 gf-story">
+          <p class="t-lead">Dort erzählte Moritz Kottmus Leonel Anger Davila von seiner Idee: das führende Start-up in Berlin für KI-Prozesse und SaaS-Lösungen aufzubauen.</p>
+          <p class="muted">Heute bauen die beiden Webseiten, Dashboards und KI-Agenten für Betriebe. Leonel ist Ihr Ansprechpartner, Moritz baut die Technik dahinter.</p>
+        </div>
+      </div>
+      <div class="grid gf-people fill">
+        <article class="gf-person span-6">
+          <div class="gf-person__pic" aria-hidden="true"><span>LA</span></div>
+          <div class="gf-person__text">
+            <p class="gf-person__name">Leonel Anger Davila</p>
+            <p class="muted">Head of Sales</p>
+            <p>Erster Kontakt, Beratung und Betreuung nach dem Start.</p>
+          </div>
+        </article>
+        <article class="gf-person span-6">
+          <div class="gf-person__pic" aria-hidden="true"><span>MK</span></div>
+          <div class="gf-person__text">
+            <p class="gf-person__name">Moritz Kottmus</p>
+            <p class="muted">Technik</p>
+            <p>Webseiten, Flowly Insights und KI-Agenten, von der Demo bis zum Betrieb.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TERMIN: booking-form -->
+  <section class="section section--contact" id="termin" aria-labelledby="termin-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 gf-contact">
+          <h2 id="termin-h">Termin anfragen. <span class="muted">Schnell und unverbindlich.</span></h2>
+          <p class="t-lead">Sagen Sie uns, worum es geht. Leonel meldet sich bei Ihnen und schlägt einen Termin vor.</p>
+          <ul class="gf-contact__list">
+            <li><svg class="gf-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"/></svg><span class="t-label muted">Telefon</span><a class="link" href="tel:+491737657282">0173 7657282</a></li>
+            <li><img class="gf-ic" src="assets/icons/whatsapp.svg" alt="" width="28" height="28"><span class="t-label muted">WhatsApp</span><a class="link" href="https://wa.me/491737657282">Nachricht schreiben</a></li>
+            <li><svg class="gf-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect width="20" height="16" x="2" y="4" rx="2"/></svg><span class="t-label muted">E-Mail</span><a class="link" href="mailto:leonel.anger.davila@gmail.com">leonel.anger.davila@gmail.com</a></li>
+          </ul>
+        </div>
+        <div class="span-7 start-6 gf-formbox">
+          <form class="form" action="mailto:leonel.anger.davila@gmail.com?subject=Terminanfrage%20%C3%BCber%20getflowly" method="post" enctype="text/plain" data-endpoint="" novalidate>
+            <div class="field"><label for="f-name">Name</label>
+              <input id="f-name" name="Name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+              <p class="field__error" id="f-name-err" hidden>Schreiben Sie Ihren Namen.</p></div>
+            <div class="field"><label for="f-contact">Telefon oder E-Mail</label>
+              <input id="f-contact" name="Kontakt" type="text" autocomplete="email" required aria-describedby="f-contact-err">
+              <p class="field__error" id="f-contact-err" hidden>Schreiben Sie eine Nummer oder E-Mail, unter der wir Sie erreichen.</p></div>
+            <fieldset class="field field--full gf-checks">
+              <legend>Leistungen</legend>
+              <label><input type="checkbox" name="Leistung" value="Neue Webseite" data-svc="webseite">Neue Webseite</label>
+              <label><input type="checkbox" name="Leistung" value="Webseite optimieren" data-svc="optimierung">Webseite optimieren</label>
+              <label><input type="checkbox" name="Leistung" value="Domain, Hosting, Betreuung" data-svc="hosting">Domain und Hosting</label>
+              <label><input type="checkbox" name="Leistung" value="Flowly Insights" data-svc="insights">Flowly Insights</label>
+              <label><input type="checkbox" name="Leistung" value="KI-Telefonassistent" data-svc="ki">KI-Telefon</label>
+              <label><input type="checkbox" name="Leistung" value="E-Mail-Automatisierung" data-svc="email">E-Mail-Automatisierung</label>
+            </fieldset>
+            <div class="field field--full"><label for="f-why">Ihr Anliegen</label>
+              <textarea id="f-why" name="Anliegen" rows="3" required aria-describedby="f-why-err"></textarea>
+              <p class="field__error" id="f-why-err" hidden>Schreiben Sie kurz, warum Sie sich melden.</p></div>
+            <div class="field"><label for="f-source">Aufmerksam geworden über</label>
+              <select id="f-source" name="Quelle" required aria-describedby="f-source-err">
+                <option value="">Bitte wählen</option>
+                <option>Empfehlung</option>
+                <option>Social Media</option>
+                <option>Google-Suche</option>
+                <option>Sonstiges</option>
+              </select>
+              <p class="field__error" id="f-source-err" hidden>Wählen Sie, wie Sie uns gefunden haben.</p></div>
+            <div class="field" data-social hidden><label for="f-social">Welche Plattform</label>
+              <select id="f-social" name="Plattform">
+                <option>Instagram</option>
+                <option>TikTok</option>
+                <option>Facebook</option>
+                <option>LinkedIn</option>
+                <option>YouTube</option>
+                <option>Andere</option>
+              </select></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Termin anfragen</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+            <p class="t-small muted">Ihr E-Mail-Programm öffnet sich mit der fertigen Nachricht. Senden Sie sie dort ab.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Erst die Demo, dann Ihre Entscheidung</h2><p class="t-lead">Per Telefon, WhatsApp oder über das Formular.</p></div>
+        <a class="btn btn--primary" href="#termin">Termin anfragen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div data-moment="liquid-type"><p class="close__word mo-lt__type" aria-hidden="true">Get Flowly</p></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><img class="gf-logo" src="img/logo-96.png" alt="" width="36" height="36">Get Flowly</a>
+          <p class="footer__lede">KI-Agenten und Webseiten aus Berlin</p>
+        </div>
+        <div class="span-2 start-7 footer__col"><h3>Leistungen</h3><ul><li><a href="#leistungen">Webseiten</a></li><li><a href="#insights">Insights</a></li><li><a href="#ki">KI-Agenten</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Firma</h3><ul><li><a href="#arbeiten">Arbeiten</a></li><li><a href="#team">Team</a></li><li><a href="#fragen">Fragen</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Kontakt</h3><ul><li><a href="#preise">Preise</a></li><li><a href="#termin">Termin</a></li><li><a href="https://wa.me/491737657282">WhatsApp</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Get Flowly</span>
+        <div class="socials"></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Schnellzugriff">
+  <a class="btn btn--primary" href="#termin">Termin anfragen</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="site.js" defer></script>
+</body>
+</html>
